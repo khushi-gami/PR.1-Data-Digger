@@ -102,24 +102,24 @@ Operations performed :
 
 🔎 Concept Usage in Project :
 
-CREATE DATABASE Create the database
-CREATE TABLE Define table structures
-PRIMARY KEY Uniquely identify records
-FOREIGN KEY Connect related tables
-INSERT INTO Add sample records
-SELECT Retrieve records
-UPDATE Modify existing records
-DELETE Remove selected records
-WHERE Filter records
-BETWEEN Filter a range of values
-ORDER BY Sort query results
-GROUP BY Group records for aggregation
-LIMIT Restrict the number of returned rows
-SUM() Calculate totals
-COUNT() Count records
-MAX() / MIN() Find maximum and minimum values
-AVG() Calculate averages
-Subqueries Retrieve products matching maximum or minimum prices
+1. CREATE DATABASE Create the database
+2. CREATE TABLE Define table structures
+3. PRIMARY KEY Uniquely identify records
+4. FOREIGN KEY Connect related tables
+5. INSERT INTO Add sample records
+6. SELECT Retrieve records
+7. UPDATE Modify existing records
+8. DELETE Remove selected records
+9. WHERE Filter records
+10. BETWEEN Filter a range of values
+11. ORDER BY Sort query results
+12. GROUP BY Group records for aggregation
+13. LIMIT Restrict the number of returned rows
+14. SUM() Calculate totals
+15. COUNT() Count records
+16. MAX() / MIN() Find maximum and minimum values
+17. AVG() Calculate averages
+18. Subqueries Retrieve products matching maximum or minimum prices
 
 📌 Project Notes :
 - The sample records are created for learning and demonstration.
