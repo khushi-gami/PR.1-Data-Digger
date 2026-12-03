@@ -1,7 +1,7 @@
 CREATE DATABASE project1;
 USE project1;
 
--- CUSTOMERS TABLE -------------------------------------------------------------
+-- CUSTOMERS TABLE --------------------------------------------------------------
 CREATE TABLE customers (
   customer_id INT PRIMARY KEY,
   name VARCHAR(50) NOT NULL,
