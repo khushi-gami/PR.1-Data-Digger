@@ -1,7 +1,7 @@
 CREATE DATABASE project1;
 USE project1;
 
--- CUSTOMERS TABLE ================================================================
+-- CUSTOMERS TABLE -------------------------------------------------------------
 CREATE TABLE customers (
   customer_id INT PRIMARY KEY,
   name VARCHAR(50) NOT NULL,
@@ -34,7 +34,7 @@ SELECT * FROM customers WHERE name = "Alice";
 
 
 
--- ORDERS TABLE ======================================================================
+-- ORDERS TABLE ------------------------------------------------------------------
 CREATE TABLE orders (
   order_id INT PRIMARY KEY,
   customer_id INT,
@@ -73,7 +73,7 @@ SELECT MAX(total_amount) AS maximum , MIN(total_amount) AS minimum , AVG(total_a
 
 
 
--- PRODUCTS TABLE ===================================================================
+-- PRODUCTS TABLE ------------------------------------------------------------------
 CREATE TABLE products (
   product_id INT PRIMARY KEY,
   product_name VARCHAR(50) NOT NULL,
@@ -116,7 +116,7 @@ SELECT product_name AS cheapest_product,price FROM products WHERE price = (SELEC
 
 
 
--- ORDER_DETAILS TABLE =================================================================
+-- ORDER_DETAILS TABLE ------------------------------------------------------------------
 CREATE TABLE order_details (
   order_detail_id INT PRIMARY KEY,
   order_id INT,
