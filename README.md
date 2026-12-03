@@ -54,72 +54,72 @@ associated with each order
 
 📋 Tables and Operations :
 
-1️⃣ Customers Table
-  Fields: customer_id, name, email, address
+1️⃣ Customers Table :
+ * Fields: customer_id, name, email, address
 
-Operations performed: - 
-➕ Inserted 8 sample customer records. - 
-📄 Retrieved all customer details. - 
-✏️ Updated a customer's address. - 
-🗑️ Deleted a customer using customer_id. - 
-🔎 Retrieved customers whose name is Alice.
+Operations performed : 
+- ➕ Inserted 8 sample customer records. 
+- 📄 Retrieved all customer details. 
+- ✏️ Updated a customer's address. 
+- 🗑️ Deleted a customer using customer_id.  
+- 🔎 Retrieved customers whose name is Alice.
 
-2️⃣ Orders Table
-  Fields: order_id, customer_id, order_date, total_amount
+2️⃣ Orders Table :
+ * Fields: order_id, customer_id, order_date, total_amount
 
-Operations performed: -
-➕ Inserted 7 sample order records. - 
-📄 Retrieved all orders. - 
-🔎 Retrieved orders for a specific customer. -
-✏️ Updated an order's total amount. - 
-🗑️ Deleted an order using order_id. - 
-📅 Retrieved orders within a specified date range usingBETWEEN. - 
-📊 Calculated the highest, lowest, and average order amount
-using MAX(), MIN(), and AVG().
+Operations performed : 
+- ➕ Inserted 7 sample order records. 
+- 📄 Retrieved all orders. 
+- 🔎 Retrieved orders for a specific customer. 
+- ✏️ Updated an order's total amount. 
+- 🗑️ Deleted an order using order_id. 
+- 📅 Retrieved orders within a specified date range usingBETWEEN. 
+- 📊 Calculated the highest, lowest, and average order amount
+  using MAX(), MIN(), and AVG().
 
-3️⃣ Products Table
-  Fields: product_id, product_name, price, stock
+3️⃣ Products Table :
+* Fields: product_id, product_name, price, stock
 
-Operations performed: - 
-➕ Inserted 8 sample product records. - 
-📄 Retrieved all product details. - 
-↕️ Sorted products by price in descending order using ORDER BY. - 
-✏️ Updated the price of a specific product. - 
-🗑️ Deleted products that were out of stock. - 
-💰 Retrieved products priced between ₹500 and ₹2,000. - 
-🏆 Retrieved the most expensive and cheapest products using MAX() and MIN() with subqueries.
+Operations performed : 
+- ➕ Inserted 8 sample product records.
+- 📄 Retrieved all product details. 
+- ↕️ Sorted products by price in descending order using ORDER BY. 
+- ✏️ Updated the price of a specific product. 
+- 🗑️ Deleted products that were out of stock. 
+- 💰 Retrieved products priced between ₹500 and ₹2,000. 
+- 🏆 Retrieved the most expensive and cheapest products using MAX() and MIN() with subqueries.
 
-4️⃣ OrderDetails Table
-  Fields: order_detail_id, order_id, product_id, quantity,subtotal
+4️⃣ OrderDetails Table :
+* Fields: order_detail_id, order_id, product_id, quantity,subtotal
 
-Operations performed: 
-➕ Inserted 7 sample order-detail records. - 
-📄 Retrieved all order details. - 
-🔎 Retrieved details for a specific order. - 
-💵 Calculated total revenue using SUM(). - 
-🏆 Retrieved the top 3 most ordered products using SUM(), GROUP BY, ORDER BY, and LIMIT. - 
-🔢 Counted how many order-detail records contain a specific product using COUNT(). -
+Operations performed : 
+- ➕ Inserted 7 sample order-detail records. 
+- 📄 Retrieved all order details. 
+- 🔎 Retrieved details for a specific order.  
+- 💵 Calculated total revenue using SUM(). 
+- 🏆 Retrieved the top 3 most ordered products using SUM(), GROUP BY, ORDER BY, and LIMIT.  
+- 🔢 Counted how many order-detail records contain a specific product using COUNT(). 
 
 🔎 Concept Usage in Project :
 
-CREATE DATABASE Create the database
-CREATE TABLE Define table structures
-PRIMARY KEY Uniquely identify records
-FOREIGN KEY Connect related tables
-INSERT INTO Add sample records
-SELECT Retrieve records
-UPDATE Modify existing records
-DELETE Remove selected records
-WHERE Filter records
-BETWEEN Filter a range of values
-ORDER BY Sort query results
-GROUP BY Group records for aggregation
-LIMIT Restrict the number of returned rows
-SUM() Calculate totals
-COUNT() Count records
-MAX() / MIN() Find maximum and minimum values
-AVG() Calculate averages
-Subqueries Retrieve products matching maximum or minimum prices
+1. CREATE DATABASE Create the database
+2. CREATE TABLE Define table structures
+3. PRIMARY KEY Uniquely identify records
+4. FOREIGN KEY Connect related tables
+5. INSERT INTO Add sample records
+6. SELECT Retrieve records
+7. UPDATE Modify existing records
+8. DELETE Remove selected records
+9. WHERE Filter records
+10. BETWEEN Filter a range of values
+11. ORDER BY Sort query results
+12. GROUP BY Group records for aggregation
+13. LIMIT Restrict the number of returned rows
+14. SUM() Calculate totals
+15. COUNT() Count records
+16. MAX() / MIN() Find maximum and minimum values
+17. AVG() Calculate averages
+18. Subqueries Retrieve products matching maximum or minimum prices
 
 📌 Project Notes :
 - The sample records are created for learning and demonstration.
