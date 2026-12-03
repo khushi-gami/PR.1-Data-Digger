@@ -54,51 +54,51 @@ associated with each order
 
 📋 Tables and Operations :
 
-1️⃣ Customers Table
-  Fields: customer_id, name, email, address
+1️⃣ Customers Table :
+ * Fields: customer_id, name, email, address
 
-Operations performed: - 
-➕ Inserted 8 sample customer records. - 
-📄 Retrieved all customer details. - 
-✏️ Updated a customer's address. - 
-🗑️ Deleted a customer using customer_id. - 
+Operations performed : 
+➕ Inserted 8 sample customer records. 
+📄 Retrieved all customer details. 
+✏️ Updated a customer's address. 
+🗑️ Deleted a customer using customer_id.  
 🔎 Retrieved customers whose name is Alice.
 
-2️⃣ Orders Table
-Fields: order_id, customer_id, order_date, total_amount
+2️⃣ Orders Table :
+ * Fields: order_id, customer_id, order_date, total_amount
 
-Operations performed: -
-➕ Inserted 7 sample order records. - 
-📄 Retrieved all orders. - 
-🔎 Retrieved orders for a specific customer. -
-✏️ Updated an order's total amount. - 
-🗑️ Deleted an order using order_id. - 
-📅 Retrieved orders within a specified date range usingBETWEEN. - 
+Operations performed : 
+➕ Inserted 7 sample order records. 
+📄 Retrieved all orders. 
+🔎 Retrieved orders for a specific customer. 
+✏️ Updated an order's total amount. 
+🗑️ Deleted an order using order_id. 
+📅 Retrieved orders within a specified date range usingBETWEEN. 
 📊 Calculated the highest, lowest, and average order amount
 using MAX(), MIN(), and AVG().
 
-3️⃣ Products Table
-Fields: product_id, product_name, price, stock
+3️⃣ Products Table :
+* Fields: product_id, product_name, price, stock
 
-Operations performed: - 
-➕ Inserted 8 sample product records. - 
-📄 Retrieved all product details. - 
-↕️ Sorted products by price in descending order using ORDER BY. - 
-✏️ Updated the price of a specific product. - 
-🗑️ Deleted products that were out of stock. - 
-💰 Retrieved products priced between ₹500 and ₹2,000. - 
+Operations performed : 
+➕ Inserted 8 sample product records.
+📄 Retrieved all product details. 
+↕️ Sorted products by price in descending order using ORDER BY. 
+✏️ Updated the price of a specific product. 
+🗑️ Deleted products that were out of stock. 
+💰 Retrieved products priced between ₹500 and ₹2,000. 
 🏆 Retrieved the most expensive and cheapest products using MAX() and MIN() with subqueries.
 
-4️⃣ OrderDetails Table
-Fields: order_detail_id, order_id, product_id, quantity,subtotal
+4️⃣ OrderDetails Table :
+* Fields: order_detail_id, order_id, product_id, quantity,subtotal
 
-Operations performed: 
-➕ Inserted 7 sample order-detail records. - 
-📄 Retrieved all order details. - 
-🔎 Retrieved details for a specific order. - 
-💵 Calculated total revenue using SUM(). - 
-🏆 Retrieved the top 3 most ordered products using SUM(), GROUP BY, ORDER BY, and LIMIT. - 
-🔢 Counted how many order-detail records contain a specific product using COUNT(). -
+Operations performed : 
+➕ Inserted 7 sample order-detail records. 
+📄 Retrieved all order details. 
+🔎 Retrieved details for a specific order.  
+💵 Calculated total revenue using SUM(). 
+🏆 Retrieved the top 3 most ordered products using SUM(), GROUP BY, ORDER BY, and LIMIT.  
+🔢 Counted how many order-detail records contain a specific product using COUNT(). 
 
 🔎 Concept Usage in Project :
 
