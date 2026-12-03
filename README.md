@@ -65,7 +65,7 @@ Operations performed: -
 🔎 Retrieved customers whose name is Alice.
 
 2️⃣ Orders Table
-  Fields: order_id, customer_id, order_date, total_amount
+Fields: order_id, customer_id, order_date, total_amount
 
 Operations performed: -
 ➕ Inserted 7 sample order records. - 
@@ -78,7 +78,7 @@ Operations performed: -
 using MAX(), MIN(), and AVG().
 
 3️⃣ Products Table
-  Fields: product_id, product_name, price, stock
+Fields: product_id, product_name, price, stock
 
 Operations performed: - 
 ➕ Inserted 8 sample product records. - 
@@ -90,7 +90,7 @@ Operations performed: -
 🏆 Retrieved the most expensive and cheapest products using MAX() and MIN() with subqueries.
 
 4️⃣ OrderDetails Table
-  Fields: order_detail_id, order_id, product_id, quantity,subtotal
+Fields: order_detail_id, order_id, product_id, quantity,subtotal
 
 Operations performed: 
 ➕ Inserted 7 sample order-detail records. - 
